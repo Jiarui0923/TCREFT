@@ -1,10 +1,6 @@
-# EFT: Explanation from Training
+# Explainability from Training with Applications to TCR-Epitope Prediction
 
-Code for *Explainability from Training with Applications to TCR-Epitope Prediction*.
-EFT tracks how a model's interpretation evolves over training and organizes per-residue
-importance trajectories into cluster-level learning explanations. Applied to four TCR-epitope
-models (TCR-SRIM, TULIP, MixTCRpred, NetTCR-2.2) on the TCR-XAI2 benchmark.
-Predicted structures of TCR-XAI2 are not provided due to the file size limits.
+Deep learning models have achieved strong performance in artificial intelligence for science, yet their black-box nature limits our understanding of how they learn scientific tasks. Existing methods for interpretability provide limited insight into how models organize evidence and evolve during learning. We introduce explainability from training (EFT), a model-agnostic paradigm that traces model interpretation during training to explain why models rely on specific features and how they organize these features as predictive evidence. We apply EFT to four state-of-the-art T cell receptor (TCR)-epitope prediction models, TCR-SRIM, TULIP, MixTCRpred, and NetTCR-2.2, spanning post-hoc and interpret-by-design approaches as well as transformers and CNNs. To investigate how structural information affects model explanations, we introduce a benchmark, TCR-XAI2, containing 388 unique experimentally resolved TCR-epitope structures, complemented by structures predicted using AlphaFold3, Boltz-2, TCRModel2, tFold-TCR, and OpenFold3. Using EFT with TCR-XAI2, we demonstrate that (1) CNN and transformer models exhibit distinct learning trajectories; (2) TCR α and β evidence can conflict during learning, limiting the benefits of jointly modeling both chains, while MHC information mitigates this; and (3) real versus predicted structural data for TCR-epitope prediction exhibits distinct TCR and peptide feature preferences as well as differing trajectories of model certainty.
 
 ## Setup
 
