@@ -1,0 +1,28 @@
+model:
+  name: tcr-srim
+  kwargs:
+    plm: esm2_t6_8M_UR50D
+    structure_reg: true
+interps:
+- tcrsrim_contactmap
+scope: pan
+seed: 0
+tracked_set: tcrxai
+brhr:
+  top_fractions:
+  - 0.25
+  - 0.5
+  - 0.75
+device: cuda
+train:
+  epochs: 200
+  track_every: 4
+  batch_size: 512
+  lr: 0.0001
+  num_workers: 4
+  reg_config:
+    split_ids: configs/train/tcrsrim_structreg_split.json
+    epoch: 5
+    regular_top_k: 0.8
+data:
+  module: native

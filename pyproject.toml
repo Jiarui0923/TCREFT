@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tcreft"
+version = "0.1.0"
+description = "Explain from Training for TCR-pMHC binding predictors, with the TCR-XAI benchmark"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "pandas",
+    "h5py",
+    "scikit-learn",
+    "scipy",
+    "pyyaml",
+    "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+include = ["tcreft*"]
+
+# Heavy, environment-specific dependencies (torch, tensorflow, pytorch-lightning, lxt,
+# transformers) are provided by the `tcr` conda env and are not pinned here so that a
+# plain `pip install -e .` does not try to reinstall them.

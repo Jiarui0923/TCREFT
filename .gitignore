@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+runs/
+runs_srim/
+TCRXAI_split/
+figures/
+data_store/
+# external models are cloned by setup_models.sh, not committed
+models/MixTCRpred/
+models/NetTCR2.2/
+models/TULIP/
+models/QCAI/
+models/tcr-srim/
+models/InterPLM/

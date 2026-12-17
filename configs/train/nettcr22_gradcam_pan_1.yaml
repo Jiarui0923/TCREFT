@@ -1,0 +1,22 @@
+model:
+  name: nettcr2.2
+  kwargs: {}
+interps:
+- nettcr2.2_gradcam
+scope: pan
+seed: 1
+tracked_set: tcrxai
+brhr:
+  top_fractions:
+  - 0.25
+  - 0.5
+  - 0.75
+device: cuda
+train:
+  epochs: 200
+  track_every: 4
+  batch_size: 64
+  lr: 0.001
+  patience: 100
+data:
+  module: native

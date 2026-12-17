@@ -1,0 +1,35 @@
+model:
+  name: tcr-srim
+  kwargs:
+    plm: esm2_t6_8M_UR50D
+    structure_reg: true
+interps:
+- tcrsrim_tfold_tcr
+scope: pan
+seed: 2
+tracked_set: tcrxai
+brhr:
+  top_fractions:
+  - 0.25
+  - 0.5
+  - 0.75
+device: cuda
+train:
+  epochs: 200
+  track_every: 4
+  batch_size: 512
+  lr: 0.0001
+  num_workers: 4
+  reg_config:
+    json: TCRXAI_split/reg/tfold_tcr/train.json
+    embedding_path: TCRXAI_split/reg/embeddings/esm2_t6_8M_UR50D
+    epoch: 5
+    regular_top_k: 0.8
+    batch_size: 16
+data:
+  module: native
+paths:
+  runs: runs_srim
+  tcrxai: TCRXAI_split/test/labeled
+  tcrxai_labeled: TCRXAI_split/test/labeled
+  tcrxai_predicted: TCRXAI_split/test/predicted

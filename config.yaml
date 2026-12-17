@@ -1,0 +1,29 @@
+# Paths and defaults. Any path is relative to `root`; experiment YAMLs (configs/train/*)
+# may override any of these under their own `paths:` block.
+
+root: .
+
+paths:
+  runs: runs                       # per-run outputs: runs/{model}/{scope}/{method}/{seed}/{dt}/
+
+  # External models, cloned by setup_models.sh.
+  models:
+    mixtcrpred: models/MixTCRpred
+    nettcr2.2: models/NetTCR2.2
+    tulip: models/TULIP
+    qcai: models/QCAI
+    tcr-srim: models/tcr-srim
+    interplm: models/InterPLM
+
+  # Model training corpora (IMMREP, TULIP VDJ, ...). Not shipped; point this at your copy.
+  data_store: data_store
+  data: data
+
+  # TCR-XAI2 benchmark (shipped). Base release + per-residue labels + predicted-structure releases.
+  tcrxai: TCR-XAI2
+  tcrxai_labeled: TCR-XAI2/20260908
+  tcrxai_predicted: TCR-XAI2/20260908_predicted
+
+  tcr_srim_embeddings: models/tcr-srim/embeddings
+
+device: cuda:0

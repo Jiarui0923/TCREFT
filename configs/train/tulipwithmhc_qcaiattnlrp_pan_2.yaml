@@ -1,0 +1,23 @@
+model:
+  name: tulip
+  kwargs:
+    nomhc: false
+interps:
+- tulip_qcai_mhc
+- tulip_attnlrp_mhc
+scope: pan
+seed: 2
+tracked_set: tcrxai
+brhr:
+  top_fractions:
+  - 0.25
+  - 0.5
+  - 0.75
+device: cuda
+train:
+  train_dir: data_store/tulip/SeenPeptides/SeenPeptides/tulip2_finetune02_bichain.csv
+  test_dir: data_store/tulip/VDJ_test_2.csv
+  epochs: 300
+  track_every: 6
+  batch_size: 512
+  lr: 0.0001

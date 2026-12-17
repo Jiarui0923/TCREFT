@@ -1,0 +1,5 @@
+pdb_id,sample_id,folder_name,stage,reason
+9d95,TCRX0578,TCRX0578_9d95_NO,missing_region,no rows for CDR2b (B CDR2_ANCHORED)
+9gv6,TCRX0583,TCRX0583_9gv6_DE,missing_region,"no rows for CDR1a (A CDR1_ANCHORED), CDR2a (A CDR2_ANCHORED), CDR3a (A CDR3_ANCHORED)"
+9gv6,TCRX0584,TCRX0584_9gv6_JK,missing_region,"no rows for CDR1a (A CDR1_ANCHORED), CDR2a (A CDR2_ANCHORED), CDR3a (A CDR3_ANCHORED)"
+9rup,TCRX0631,TCRX0631_9rup_ab,missing_region,"no rows for CDR3a (A CDR3_ANCHORED), CDR2b (B CDR2_ANCHORED)"

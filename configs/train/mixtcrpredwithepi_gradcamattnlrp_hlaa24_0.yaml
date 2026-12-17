@@ -1,0 +1,25 @@
+model:
+  name: mixtcrpred
+  kwargs:
+    variant: with_epi
+interps:
+- mixtcrpred_attnlrp
+- mixtcrpred_gradcam
+scope: HLA-A*24
+seed: 0
+tracked_set: tcrxai
+brhr:
+  top_fractions:
+  - 0.25
+  - 0.5
+  - 0.75
+device: cuda
+train:
+  epochs: 50
+  track_every: 1
+  batch_size: 64
+  gpus: 1
+  num_workers: 4
+data:
+  module: native
+  allele: HLA-A*24

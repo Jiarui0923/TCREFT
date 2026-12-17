@@ -1,0 +1,4 @@
+pdb_id,sample_id,folder_name,stage,reason
+9gv6,TCRX0583,TCRX0583_9gv6_DE,missing_region,no rows for CDR3a
+9gv6,TCRX0584,TCRX0584_9gv6_JK,missing_region,no rows for CDR3a
+9rup,TCRX0631,TCRX0631_9rup_ab,missing_region,no rows for CDR3a
